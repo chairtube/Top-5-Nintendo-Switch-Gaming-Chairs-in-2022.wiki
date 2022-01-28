@@ -4,7 +4,7 @@ The Nintendo Switch is a top-ranked console that has fans bragging about its ama
 
 ## Top 5 Best Nintendo Switch Gaming Chairs
 
-Are you looking for the best [gaming chair for the Nintendo Switch in 2022](gaming chair for the Nintendo Switch in 2022)? I have spent hours researching the market, reading reviews, and gathering the top 10 best Nintendo Switch gaming chairs to make this easy-to-read guide. That allows you to make a fast, informative buy decision.
+Are you looking for the [best gaming chair for the Nintendo Switch in 2022](https://www.chairtube.com/2022/01/top-5-x-rocker-nintendo-switch-gaming-chairs-reviewed.html)? I have spent hours researching the market, reading reviews, and gathering the top 10 best Nintendo Switch gaming chairs to make this easy-to-read guide. That allows you to make a fast, informative buy decision.
 
 
 ## X Rocker Vibe 2.1 Wireless Bluetooth Floor Gaming Chair
